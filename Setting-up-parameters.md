@@ -8,7 +8,7 @@ Boundary conditions, body forces, fluid and flow properties can be easily specif
 nec
 {label_i [vertex|edge|triangle] [f|v|n] {values}} i=1, nbc
 
-Slip
+[Slip]
 nbc
 {label_i [vertex|edge|triangle] {value}} i=1, nbc
 
