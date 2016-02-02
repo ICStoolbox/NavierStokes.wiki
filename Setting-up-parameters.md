@@ -23,3 +23,5 @@ Domain
 nbm
 {label_i nu rho} i=1, nbm
 ```
+
+The character ```f``` found in Dirichlet or Neumann conditions indicates that the numerical values are associated with a file ```file.sol``` that must be specified on the command line: ```-s file.sol```.
