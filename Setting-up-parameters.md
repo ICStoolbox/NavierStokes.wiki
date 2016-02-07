@@ -37,7 +37,7 @@ Dirichlet
 4 vertex v 0. 0.
 
 Gravity
-0  -9.81
+0. -9.81
 
 Domain
 1
