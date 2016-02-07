@@ -25,3 +25,21 @@ nbm
 ```
 
 The character ```f``` found in Dirichlet or Neumann conditions indicates that the numerical values are associated with a file ```data.sol``` that must be specified on the command line: ```-s data.sol```.
+
+###### example 1: Dirichlet boundary condition, single fluid
+Suppose you want to assign homogenous and non-homogeneous Dirichlet boundary conditions on parts of the boundary and no Neumann condition (e.g. to resolve the LID drive cavity test case). Write the following lines in the parameter file:
+```
+Dirichlet
+4                 # four boundary conditions specified, one for each side of cavity
+1 vertex v 0. 0.
+2 vertex v 0. 0.
+3 vertex v 1. 0.
+4 vertex v 0. 0.
+
+Gravity
+0  -9.81
+
+Domain
+1
+0 1. 1.   # fluid properties (nu and rho) for domain labelled 0 
+```
